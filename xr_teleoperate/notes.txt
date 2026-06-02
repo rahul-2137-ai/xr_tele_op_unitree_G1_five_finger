@@ -1,0 +1,8 @@
+python teleop_hand_and_arm.py --ee  inspire_dfx
+
+
+https://192.168.123.81:8012/?ws=wss://192.168.123.81:8012
+
+
+
+python -m teleimager.image_client --host 0.0.0.0
